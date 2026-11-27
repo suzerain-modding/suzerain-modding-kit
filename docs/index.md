@@ -57,6 +57,12 @@ Contributions are welcome. See [CONTRIBUTING.md](https://github.com/suzerain-mod
 
 This project is licensed under the [ISC License](https://github.com/suzerain-modding/suzerain-modding-kit/blob/main/LICENSE).
 
-## Disclaimer
+## Disclaimers
+
+### Affiliation
 
 Suzerain Modding Kit is an unofficial, community-made API for modding Suzerain. It is not affiliated with, endorsed by, or sponsored by Torpor Games. Suzerain is the property of Torpor Games.
+
+### AI Usage
+
+Suzerain Modding Kit is a human-led, open-source project that contains some AI-generated code and documentation and accepts contributions from developers who may or may not use AI in their work. All pull requests undergo human review, and no artwork is AI-generated.

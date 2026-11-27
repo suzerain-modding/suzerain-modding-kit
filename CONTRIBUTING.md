@@ -8,6 +8,10 @@ Please read and follow the [coding guidelines](CODING_GUIDELINES.md) when contri
 
 Reading the [Suzerain Implementation Info](suzerain_implementation_info.md) document will also be helpful in understanding how Suzerain works.
 
+## AI Policy
+
+We welcome contributions regardless of whether AI tools were used in their development. For transparency and to facilitate the review process, we encourage contributors to briefly outline any AI usage in their pull request descriptions.
+
 ## Basic Setup
 
 This contributor workflow is verified on Windows with the Steam version of Suzerain.
